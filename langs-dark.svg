@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="195" viewBox="0 0 440 195" fill="none" role="img">
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+  .title { font-size: 18px; font-weight: 600; fill: #3fb6c0; }
+  .lbl { font-size: 14px; fill: #e6edf3; }
+  .val { font-size: 14px; font-weight: 700; fill: #e6edf3; }
+  .muted { font-size: 12px; fill: #8b949e; }
+  .rise { animation: rise .6s ease-out both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  .grow { transform-origin: 25px 60px; animation: grow 1s ease-out both; } @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  
+</style>
+<text x="25" y="35" class="title rise">Most used languages</text><defs><clipPath id="bar"><rect x="25" y="55" width="390" height="10" rx="5"/></clipPath></defs><g clip-path="url(#bar)" class="grow"><rect x="25.00" y="55" width="287.14" height="10" fill="#3178c6"/><rect x="311.64" y="55" width="45.35" height="10" fill="#89e051"/><rect x="356.49" y="55" width="21.68" height="10" fill="#f1e05a"/><rect x="377.66" y="55" width="17.94" height="10" fill="#e34c26"/><rect x="395.10" y="55" width="12.23" height="10" fill="#ab8fc7"/><rect x="406.83" y="55" width="8.67" height="10" fill="#8b949e"/></g><g class="rise" style="animation-delay:300ms"><circle cx="30" cy="93" r="5" fill="#3178c6"/><text x="43" y="98" class="lbl">TypeScript</text><text x="210" y="98" class="muted" text-anchor="end">73.5%</text></g><g class="rise" style="animation-delay:410ms"><circle cx="235" cy="93" r="5" fill="#89e051"/><text x="248" y="98" class="lbl">Shell</text><text x="415" y="98" class="muted" text-anchor="end">11.5%</text></g><g class="rise" style="animation-delay:520ms"><circle cx="30" cy="123" r="5" fill="#f1e05a"/><text x="43" y="128" class="lbl">JavaScript</text><text x="210" y="128" class="muted" text-anchor="end">5.4%</text></g><g class="rise" style="animation-delay:630ms"><circle cx="235" cy="123" r="5" fill="#e34c26"/><text x="248" y="128" class="lbl">HTML</text><text x="415" y="128" class="muted" text-anchor="end">4.5%</text></g><g class="rise" style="animation-delay:740ms"><circle cx="30" cy="153" r="5" fill="#ab8fc7"/><text x="43" y="158" class="lbl">CSS</text><text x="210" y="158" class="muted" text-anchor="end">3.0%</text></g><g class="rise" style="animation-delay:850ms"><circle cx="235" cy="153" r="5" fill="#8b949e"/><text x="248" y="158" class="lbl">Other</text><text x="415" y="158" class="muted" text-anchor="end">2.1%</text></g>
+</svg>
